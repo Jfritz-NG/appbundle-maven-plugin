@@ -224,7 +224,7 @@ public class CreateApplicationBundleMojo extends AbstractMojo {
     /**
      * The value for the <code>JVMVersion</code> key.
      *
-     * @parameter default-value="1.6+"
+     * @parameter default-value="1.8+"
      */
     private String jvmVersion;
 
